@@ -82,6 +82,19 @@ Every change is one undo step.
 `#` is replaced by the number, `##` pads it to two digits (`sw-##` gives sw-01, sw-02, …); without
 `#` the number is appended.
 
+## The context menu
+
+Right-click a device, text, line or connection point for a menu with what you most often change:
+
+- **Type ▸**: the device type, grouped as in the panel (for devices; with several selected, all of
+  them get it)
+- **Move to layer ▸**: the layers, the current one ticked
+- **Clone**: copies, like Duplicate
+- **Delete**
+
+Right-clicking something already selected keeps the selection, so the menu works on all of it;
+anything else is selected first. Right-click and drag still pans the view.
+
 ## Aligning (smart guides)
 
 Hold **Ctrl while dragging** a device, note or selection: it snaps into line with nearby devices and

@@ -59,12 +59,15 @@ draw.io layers (hidden ones hidden), and sub-layers as layers named after both (
 ## Layer backgrounds
 
 The square icon in a layer's row opens its background: a rectangle behind the layer's devices and
-texts, grouping them, with a **margin** around them. Choose **rounded** (with a radius) or **square**
+texts, and those of the layers under it, grouping them, with a **margin** around them. Where a layer
+under it has a background of its own, the outer background holds it, so backgrounds nest (a
+building around its rooms, a room around its racks). Choose **rounded** (with a radius) or **square**
 corners, a **border** (none, solid, dashed, dotted) with its width and color, and a **fill** color
 with its **opacity** in percent.
 
 It follows the devices as they move and resize, sits under everything else (clicks go through it),
-is left out while the layer is hidden or empty, and the frame and Fit include it. Lines do not
+is left out while the layer is hidden or empty, and the frame and Fit include it. A layer with a
+background is a group for [[auto layout|Auto layout]]: its devices are kept together. Lines do not
 count, since they may run to other layers. SVG, PNG and draw.io show it (on the layer's draw.io
 layer, skipped when read back). The icon shows its fill and border; it is outlined when the layer
 has none.

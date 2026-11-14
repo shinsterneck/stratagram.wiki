@@ -19,7 +19,9 @@ crossing lines.
   switch below it are not.
 - Diagram layers set the rows too: devices on different layers never share a row, later layers
   (lower in the layer list) go below earlier ones, and the top of the hierarchy comes from the
-  first layer.
+  first layer. A sub-layer goes with the layer it is under, unless it (or a layer between) has a
+  [[background|Layers and sheets]]: then it is a group of its own, so the devices of one NetBox
+  location, say, stay together and its background does not reach into another's.
 
 **Radial:** rings around that device, each branch in its own wedge.
 

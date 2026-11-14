@@ -36,6 +36,7 @@
 | Arrow keys / Shift+arrows | Nudge 10 px / 1 px |
 | Ctrl while dragging | Align with smart guides |
 | Shift+drag a port | Move it (instead of drawing a line) |
+| Right-click an item | Context menu: type, layer, clone, delete |
 
 ## Arranging
 

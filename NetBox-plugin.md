@@ -2,6 +2,12 @@ The NetBox plugin (NetBox 4.5 to 4.7) puts the Stratagram editor on every site's
 
 - The site is drawn from its devices, cables, circuits and patch panels, with a sheet for each
   location, also shown on the location's own Diagram tab.
+- Each type of device is on a layer of its own, and each device on a sub-layer under its type's,
+  to show or hide them by type or one by one.
+- Each location is a layer too, with the locations inside it and its devices' layers by type under
+  it. Its background, in a color of its own with a dotted border a shade darker, makes it a tinted
+  area on the drawing that holds its devices, the locations inside it nested in it. A device moved
+  to another location in NetBox moves to that location's layer at the next refresh.
 - The diagram is saved in NetBox and refreshed from it later without moving what you arranged.
 - The data comes from NetBox's own models, filtered by each user's object permissions, with no API
   tokens. Viewing, adding and changing site diagrams are NetBox permissions of their own.
@@ -22,8 +28,8 @@ PLUGINS = ["netbox_stratagram"]
 
 and run NetBox's migrations and `collectstatic`.
 
-The settings (`PLUGINS_CONFIG`: device types by role, which devices are drawn, layers by type, line
-routing, which devices show their front ports) are described in the
+The settings (`PLUGINS_CONFIG`: device types by role, which devices are drawn, layers by type and
+by location, line routing, which devices show their front ports) are described in the
 [plugin's README](https://github.com/shinsterneck/stratagram/blob/main/netbox-plugin/README.md),
 which is also its page on [PyPI](https://pypi.org/project/netbox-stratagram/).
 
