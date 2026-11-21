@@ -9,6 +9,10 @@ The NetBox plugin (NetBox 4.5 to 4.7) puts the Stratagram editor on every site's
   area on the drawing that holds its devices, the locations inside it nested in it. A device moved
   to another location in NetBox moves to that location's layer at the next refresh.
 - The diagram is saved in NetBox and refreshed from it later without moving what you arranged.
+- **Refresh from NetBox** asks what to bring in: a tree like the layer list (locations, device
+  types, devices, their interfaces), nothing selected at first. Checking an entry takes everything
+  under it; the site at the top takes everything, which is the full refresh. Choose **Update this
+  sheet** or **Add as a new sheet**; a new sheet is laid out and shown right away.
 - The data comes from NetBox's own models, filtered by each user's object permissions, with no API
   tokens. Viewing, adding and changing site diagrams are NetBox permissions of their own.
 - The editor follows NetBox's light/dark switch until you pick a [[theme|Themes]].
