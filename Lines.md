@@ -114,6 +114,9 @@ edge end there.
 - A point can carry a **label** (in the panel, or double-click the point). It sits just beyond the
   end of its line, continuing its direction, so an arrow ending at a point labeled "Internet" points
   at the word. The point stays invisible in exports, its label does not.
+- A point can have a **color** (in the panel): it is then drawn as a dot in that color, also in
+  exports and draw.io, and its label takes the color. Points without a color stay invisible in
+  exports.
 - **+ Point** (Ctrl+Shift+P) adds a point on its own, for example to draw a free-standing arrow
   between two points. X/Y can be typed in the panel.
 - Points live on layers, can be selected, duplicated and deleted. Deleting one removes its lines,

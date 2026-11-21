@@ -43,6 +43,10 @@ to the grid when snap is on. For an exact spot, set side and "Position along sid
   them (see [[Lines]]).
 - Shift+drag always moves.
 
+**Color a port:** select it and pick a **Color** in the panel (**Default color** goes back). A
+connected port is filled with its color, an unconnected one outlined in it, on the canvas and in
+every export.
+
 ## Connecting
 
 Drag from a device **border** or an existing **port** and drop on another device, its border or a
