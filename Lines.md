@@ -63,12 +63,12 @@ Routing is **straight**, **orthogonal** (lines in lanes of their own where they 
 ## Moving one end of a line
 
 Select a line: round handles show at its ends. Drag one of them to move just that end: onto another
-port, a device's border (a port is made there), a patch panel's socket, or empty space (a free
-end). The other lines at the old port stay where they are, and the line stays selected. A port
-that was made automatically and has no line left is removed; named ports and ports from NetBox
-stay.
+port, a device's border (a port is made there), a patch panel's socket, a joint (a connection
+point other lines meet at), or empty space (a free end). The other lines at the old port or joint
+stay where they are, and the line stays selected. A port that was made automatically and has no
+line left is removed; named ports and ports from NetBox stay.
 
-Without a line selected, dragging a port moves the port itself, with all its lines.
+Without a line selected, dragging a port or a joint moves it, with all its lines.
 
 ## Bending a line
 
