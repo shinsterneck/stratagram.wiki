@@ -22,6 +22,10 @@ crossing lines.
   first layer. A sub-layer goes with the layer it is under, unless it (or a layer between) has a
   [[background|Layers and sheets]]: then it is a group of its own, so the devices of one NetBox
   location, say, stay together and its background does not reach into another's.
+- Such groups are laid out on their own and placed side by side, each headed by the device its
+  lines come in through, and shifted so the lines into them do not cross.
+- A line passing other rows runs straight down, and devices hanging off a pair are centered under
+  it.
 
 **Radial:** rings around that device, each branch in its own wedge.
 

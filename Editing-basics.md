@@ -121,6 +121,7 @@ devices, so links become straight. A red dashed guide shows what it lined up wit
   fit.
 - **Snap and grid:** **Snap** and **Grid** in the toolbar (Ctrl+' for the grid); both are
   remembered.
+- **A narrow window:** the toolbar scrolls; use the arrows at its ends or the mouse wheel over it.
 
 ## Delete, duplicate, undo
 

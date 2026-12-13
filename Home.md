@@ -1,6 +1,6 @@
 Stratagram is a network diagram editor with standardized stencils and line types, quick add and
-auto layout. It runs as a desktop app (Linux, Windows), in the browser and inside NetBox. These
-pages explain how to install it and how to use it. The [homepage](https://stratagram.app/) shows
+auto layout. It runs as a desktop app (Linux, Windows), in the browser and inside NetBox, in English
+and Simplified Chinese. These pages explain how to install it and how to use it. The [homepage](https://stratagram.app/) shows
 what it looks like.
 
 **Getting it**
@@ -26,6 +26,6 @@ what it looks like.
 - [[Browser editor]]: online, as an installable app, embedded in other pages
 - [[NetBox plugin]]
 - [[Keyboard shortcuts]]
-- [[Configuration]]: settings, frame defaults, file dialogs
+- [[Configuration]]: language, settings, frame defaults, file dialogs
 - [[Code layout]]
 - [[Releases and packaging]]

@@ -8,6 +8,10 @@ stratagram --export-png IN.stratagram OUT.png [SCALE]   (pixels per unit, defaul
 stratagram --layout KIND IN.stratagram OUT.stratagram [SPACING]
 ```
 
+Add `--lang zh-CN` to generate text (captions, names of new layers) in Simplified Chinese; it is
+English by default, whatever the system language, so the same file exports the same everywhere.
+Error messages follow `LC_ALL`, `LC_MESSAGES` or `LANG`, then the system language.
+
 Passing a file name opens it in the editor; if it does not exist yet, Ctrl+S saves to that name.
 
 ## Exports

@@ -12,7 +12,9 @@ The **Layers** list is at the bottom of the properties panel.
   cannot be dropped on locked devices). New items cannot be added while a locked layer is active,
   and a locked layer cannot be removed. Locked items still serve as Ctrl+drag alignment targets.
 - The **tag** icon shows the layer's name in the lower right corner of each of its devices (on
-  screen and in exports). It is off by default and can be turned on per layer.
+  screen and in exports). It is off by default and can be turned on per layer. With a device
+  selected, drag its layer name anywhere, also outside the device; it moves along with the device,
+  and **Auto position** beside the name in the panel puts it back in the corner.
 - **Remove** deletes the active layer with everything on it (asking first if it is not empty;
   Ctrl+Z restores it). The last layer cannot be removed.
 - Move a selection to another layer with the **Layer** box in the panel.

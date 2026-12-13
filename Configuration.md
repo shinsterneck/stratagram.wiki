@@ -1,3 +1,12 @@
+## Language
+
+The editor speaks English and Simplified Chinese. It starts in the language of the system (or the
+browser), and the language box in the desktop status bar or the web toolbar switches it; the choice
+is remembered. Texts not yet translated show in English. Switching changes the interface and the
+text the app generates (status messages, captions, new layers and sheets), while names and text
+already in the diagram stay as they are. Exports use the editor's language; on the
+[[command line|Command line]] they are in English unless `--lang zh-CN` is given.
+
 ## The configuration file
 
 `stratagram.conf` holds the [[frame defaults|Frames]] and the app's other settings. It lives in:
