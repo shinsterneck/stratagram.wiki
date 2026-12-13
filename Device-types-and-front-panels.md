@@ -23,6 +23,10 @@ be typed in. The type sets the outline and a symbol:
 | virtual switch | a rounded box with a switch's two arrows in a dashed frame (quick add vswitch, vss) |
 | distributed virtual switch | the arrows over three hosts tied together (quick add dvs, vds, dvswitch) |
 | cloud proxy | a cloud with a shield: a cloud security proxy or SaaS secure web gateway (quick add proxy, swg) |
+| lan fabric | a rounded box with an inner frame: two spines wired to three leaves (quick add computefabric) |
+| san fabric | the spines wired to a storage cylinder (quick add storagefabric, fcfabric) |
+| converged fabric | the spines wired to a server and a storage cylinder |
+| ai fabric | the spines wired to two GPU chips (quick add gpufabric, aibackend) |
 | patch panel | a rack panel's front with numbered sockets (see below) |
 | none or custom | a rounded box |
 
