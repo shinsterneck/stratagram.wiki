@@ -2,7 +2,8 @@
 
 The **Type** list in the panel is grouped by category: Routing & switching, Security, Wireless,
 Servers & clients, Virtualization, Data center, Cabling, Internet & cloud. Any other type can still
-be typed in. The type sets the outline and a symbol:
+be typed in. Each type has a small picture of its stencil there and in the right-click menu. The
+type sets the outline and a symbol:
 
 | Type | Shape |
 |---|---|

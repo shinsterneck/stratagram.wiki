@@ -57,6 +57,7 @@
 | Ctrl+I | Deep zoom on or off |
 | Ctrl+' | Grid on or off |
 | Ctrl+B | Show or hide the properties panel |
+| F1 | Show or hide the help |
 
 In the [[browser editor|Browser editor]], Ctrl+N, Ctrl+Shift+N, Ctrl+Shift+T and Ctrl+Shift+P belong
 to the browser; use the toolbar buttons instead.

@@ -86,12 +86,23 @@ Every change is one undo step.
 `#` is replaced by the number, `##` pads it to two digits (`sw-##` gives sw-01, sw-02, …); without
 `#` the number is appended.
 
+## The panel
+
+The properties panel on the right (Ctrl+B) shows the selection's settings, each beside its label;
+with nothing selected, the frame's. A color field shows the color with its code: click it for a
+list of colors that suit it, or **Custom color…** at its end for any other color from the color
+picker. The selected layer's background settings sit above the layer list (see
+[[Layers and sheets]]).
+
+**Help** in the toolbar (F1) opens a panel of tips on the mouse and keyboard, beside the properties
+panel. It starts closed.
+
 ## The context menu
 
 Right-click a device, text, line or connection point for a menu with what you most often change:
 
-- **Type ▸**: the device type, grouped as in the panel (for devices; with several selected, all of
-  them get it)
+- **Type ▸**: the device type, grouped as in the panel with a picture of each stencil (for devices;
+  with several selected, all of them get it)
 - **Move to layer ▸**: the layers, the current one ticked
 - **Clone**: copies, like Duplicate
 - **Delete**
